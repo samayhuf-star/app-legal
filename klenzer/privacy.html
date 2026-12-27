@@ -32,14 +32,14 @@ footer { color: var(--muted); font-size: 0.9rem; padding-bottom: 3rem; }
   </header>
   <main>
 
-    <p class="muted">Effective 11 December 2026. Publisher: Samay Vashsht.</p>
+    <p class="muted">Effective 27 December 2026. Publisher: Samay Vashsht.</p>
     <div class="card">
-      <p><strong>What changed (11 December 2026):</strong> Klenzer now uses Google Firebase Analytics and Firebase Crashlytics for anonymous usage analytics and crash or diagnostic reports. Your photos, videos and contacts are still processed only on the device and are not uploaded. There is still no advertising and no cross-app tracking.</p>
+      <p><strong>What changed (27 December 2026):</strong> This policy now lists every outside service in Klenzer in one place: Google AdMob (ads for free users), Firebase Analytics, Firebase Crashlytics (crash reports) and OneSignal (push notifications, only if you turn them on). Your photos, videos and contacts are still processed only on your device and are never uploaded.</p>
     </div>
     <p>This policy describes how Klenzer (“the app”) handles information. Klenzer is a phone storage cleaner for iPhone and Android, published by Samay Vashsht.</p>
 
     <h2>The short version</h2>
-    <p>Your photos, videos and contacts stay on your device and are never uploaded. There is no account and no sign-in. Klenzer uses Google Firebase Analytics and Firebase Crashlytics to collect anonymous usage analytics (such as screens viewed, features used, and paywall and purchase events) and crash or diagnostic reports. It does not use advertising SDKs and does not sell your information. Purchases are handled by the Apple App Store or Google Play on your device. Klenzer does not collect your name, email address, payment card details or account ID.</p>
+    <p>Your photos, videos and contacts stay on your device and are never uploaded. There is no account and no sign-in. Klenzer uses Google AdMob to show ads to free users, Firebase Analytics for usage analytics, Firebase Crashlytics for crash reports, and OneSignal for push notifications if you turn them on, as described below. Klenzer Pro subscribers do not see ads. Purchases are handled by the Apple App Store or Google Play on your device. Klenzer does not collect your name, email address, payment card details or account ID.</p>
 
     <h2>Photos and videos</h2>
     <p>With your permission, Klenzer reads your photo and video library on the device to find duplicate and near-identical photos, blurry photos, screenshots, Live Photos, short and screen recordings, and large videos, and to measure their file sizes. It also reads the device’s total and free storage to show those figures on the home screen. This media is processed on the device only and is never uploaded to us or to anyone else.</p>
@@ -61,29 +61,34 @@ footer { color: var(--muted); font-size: 0.9rem; padding-bottom: 3rem; }
     <p>Klenzer stores a few small preferences locally: whether you have finished the intro, how many free items you have used today, the running total of space you have cleared, whether you turned reminders on, and whether you chose not to see the Recently Deleted reminder again. It also keeps an on-device scan cache (file sizes and small image fingerprints, keyed by photo ID and modification date) so later scans can skip unchanged items, plus temporary thumbnails you can clear in the app. None of this is uploaded. Deleting the app removes this local data.</p>
 
     <h2>Reminders</h2>
-    <p>If you turn reminders on, Klenzer schedules a local notification on the device every few days with your current used and total storage. Reminders are created and delivered by your phone itself. No server is involved, nothing is sent to us, and no push token is collected. You can turn reminders off in Klenzer Settings or in your device Settings.</p>
+    <p>If you turn reminders on, Klenzer schedules local reminder notifications on the device. Your phone creates and delivers these itself. Turning notifications on also registers your device for push notifications, described under “Push notifications” below. You can turn them off in Klenzer Settings or in your device Settings.</p>
 
     <h2>Purchases</h2>
     <p>Beyond the free daily limit, deleting items, merging contacts and adding photos to Secret Album require Klenzer Pro. Converting Live Photos to stills requires Klenzer Pro. Pro is sold through the Apple App Store or Google Play as an auto-renewing yearly subscription (<code>com.krosz.klenzer.yearly</code>), an auto-renewing monthly subscription (<code>com.krosz.klenzer.monthly</code>), or a one-time lifetime unlock (<code>com.krosz.klenzer.lifetime</code>). Prices are shown in the app from the store’s own localized price at the time of purchase. Monthly and yearly subscriptions include a 7-day free trial for new subscribers; the lifetime purchase has no trial.</p>
     <p>The app talks only to Apple or Google, using the store’s own purchase system on the device, to load products, complete or restore a purchase, and check whether Pro is active. We do not receive your payment card details. When you view the paywall or complete or restore a purchase, Klenzer may log those events through Firebase Analytics (for example which product was shown or purchased). That does not include payment card or billing details. You can restore a previous purchase from Settings or from the Klenzer Pro screen.</p>
 
-    <h2>Analytics, crash reporting and tracking</h2>
-    <p>Klenzer includes Google Firebase Analytics and Firebase Crashlytics (Google LLC). These services help us understand how the app is used and fix crashes or technical problems. They are not used for advertising, cross-app tracking or selling your information.</p>
-    <p><strong>Usage analytics (Firebase Analytics).</strong> Klenzer logs anonymous events such as screens viewed, features used, paywall impressions, and purchase or restore outcomes (not payment details). This may include:</p>
+    <h2>Advertising</h2>
+    <p>Free users may see ads from Google AdMob. Klenzer Pro subscribers do not. To serve and measure ads, AdMob may collect your device’s advertising ID, IP address, device information and how you interact with ads. Ads may be personalised or non-personalised. On iPhone, Klenzer shows Apple’s App Tracking Transparency prompt, and your advertising ID is available for ads only if you allow it. Where required, Google’s consent message is also shown before ads are requested. You can change your choice in your device settings. Your photos, videos and contacts are never used for ads. See <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer">how Google uses data in advertising</a>.</p>
+
+    <h2>Analytics and crash reports</h2>
+    <p><strong>Usage analytics (Firebase Analytics).</strong> Klenzer logs events such as screens viewed, features used, paywall views, and purchase or restore outcomes (not payment details). This may include:</p>
     <ul>
-      <li>a Firebase app instance identifier (not used for advertising);</li>
+      <li>a Firebase app instance identifier;</li>
       <li>device model, operating system version and app version;</li>
       <li>approximate country or region (derived from IP address by Google); and</li>
       <li>event names and parameters tied to in-app actions.</li>
     </ul>
-    <p><strong>Crash and diagnostics (Firebase Crashlytics).</strong> If the app crashes or hits certain errors, Crashlytics may send a crash report that can include stack traces, device model, OS version, app version, app state at the time of the crash, and the same Firebase app instance identifier. Crash reports do not include your photos, videos, contacts or Secret Album contents.</p>
-    <p>Klenzer does not use the advertising identifier (IDFA on iOS or GAID on Android) for analytics or ads, does not track you across other companies’ apps or websites, and does not show an App Tracking Transparency prompt for this Firebase use. How Google handles Firebase data is described in <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Google’s Firebase privacy information</a>.</p>
+    <p><strong>Crash reports (Firebase Crashlytics).</strong> If the app crashes or hits certain errors, Crashlytics may send a report that can include stack traces, device model, operating system version, app version, the state of the app at the time, and an installation identifier. Crash reports do not include your photos, videos, contacts or Secret Album contents.</p>
+    <p>How Google handles this data is described in <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Google’s Firebase privacy information</a>.</p>
+
+    <h2>Push notifications</h2>
+    <p>If you turn notifications on, Klenzer registers your device with OneSignal so we can send you occasional tips. OneSignal receives your device’s push token, a random identifier, your IP address, basic device details, and whether a notification was delivered or opened. Nothing is sent to OneSignal for this until you turn notifications on, and you can turn them off at any time. See <a href="https://onesignal.com/privacy_policy" rel="noopener noreferrer">OneSignal’s privacy policy</a>.</p>
 
     <h2>Permissions</h2>
-    <p>Photo and video library access is needed to scan, delete, convert and add to Secret Album. Contacts access is optional and only requested when you open Merge Contacts. Face ID is optional and only used to unlock Secret Album. Notification permission is optional and only requested if you turn on reminders. Klenzer does not request camera, microphone, location or tracking permission. You can change or revoke any permission at any time in your device Settings.</p>
+    <p>Photo and video library access is needed to scan, delete, convert and add to Secret Album. Contacts access is optional and only requested when you open Merge Contacts. Face ID is optional and only used to unlock Secret Album. Notification permission is optional and only requested if you turn on reminders. On iPhone, tracking permission is optional and is used only for ads. Klenzer does not request camera, microphone or location permission. You can change or revoke any permission at any time in your device Settings.</p>
 
     <h2>Sharing</h2>
-    <p>We do not sell your information. Your photos, videos and contacts are not shared with anyone. Anonymous analytics and crash data are processed by Google under Firebase as described above. Apple or Google processes payments under their own privacy policies.</p>
+    <p>We do not sell your information. Your photos, videos and contacts are not shared with anyone. Google receives advertising, analytics and crash data, and OneSignal receives notification data, as described above. Apple or Google processes payments under their own privacy policies.</p>
 
     <h2>Retention and deletion</h2>
     <p>Everything Klenzer stores on the device, including Secret Album, preferences, scan cache and reminders, stays on your device and is removed when you delete the app. Purchase records are held by Apple or Google. Restoring a purchase unlocks Pro again if the store still shows a valid purchase.</p>
